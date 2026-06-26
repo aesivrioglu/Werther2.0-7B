@@ -1,0 +1,15 @@
+﻿.env
+.env.*
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.idea/
+rag_db/
+*.bin
+*.gguf
+*.safetensors
+*.pt
+*.h5
+*.log
